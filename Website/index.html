@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpenseMate | Login</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js" defer></script>
+</head>
+
+<body class="login-page">
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <h1 class="logo">ExpenseMate</h1>
+
+            <p class="tagline">
+                Manage your money, manage your future.
+            </p>
+
+            <h2>Welcome Back!</h2>
+
+            <p class="login-description">
+                Please login to access your expense dashboard.
+            </p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <p id="loginError" class="error-message"
+                   role="alert"></p>
+
+                <button type="submit" id="loginButton">
+                    Login
+                </button>
+
+            </form>
+
+            <p class="demo-info">
+                Demo Email: test@example.com<br>
+                Demo Password: Test@123
+            </p>
+
+            <p class="footer-text">
+                Your personal finance companion.
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

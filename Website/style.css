@@ -1,0 +1,843 @@
+
+/* =====================================
+   EXPENSEMATE - DARK LAVENDER THEME
+===================================== */
+
+
+/* =====================================
+   1. GENERAL RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --primary: #9274D0;
+    --primary-dark: #795CB5;
+
+    --background: #211C2E;
+    --card: #302941;
+    --card-light: #39314D;
+
+    --text: #F5F1FC;
+    --secondary-text: #B8ADC9;
+
+    --border: #514664;
+
+    --income: #A8E6CF;
+    --expense: #F4B6C2;
+    --balance: #C9B5FF;
+
+    --light-purple: #44375D;
+    --error: #FF8585;
+}
+
+
+/* =====================================
+   2. LOGIN PAGE
+===================================== */
+
+.login-page {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: var(--text);
+}
+
+
+.login-container {
+    width: 100%;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+}
+
+
+.login-card {
+    background: var(--card);
+
+    width: 100%;
+    max-width: 420px;
+
+    padding: 40px 35px;
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+
+    text-align: center;
+}
+
+
+.logo {
+    color: var(--balance);
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+
+.tagline {
+    color: var(--secondary-text);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+
+.login-card h2 {
+    color: var(--text);
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+
+.login-description {
+    color: var(--secondary-text);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   3. FORM ELEMENTS
+===================================== */
+
+.form-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+
+.form-group label {
+    display: block;
+
+    color: var(--text);
+    font-size: 14px;
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+
+.form-group input,
+.form-group select {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    background: var(--card-light);
+    color: var(--text);
+
+    transition: 0.2s ease;
+}
+
+
+.form-group input::placeholder {
+    color: #A89DB9;
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+
+    border-color: var(--primary);
+
+    box-shadow: 0 0 0 3px rgba(146, 116, 208, 0.18);
+
+}
+
+
+/* =====================================
+   4. BUTTONS
+===================================== */
+
+#loginButton,
+#addTransactionButton {
+
+    width: 100%;
+
+    padding: 13px;
+
+    background: var(--primary);
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 8px;
+
+    transition: 0.2s ease;
+}
+
+
+#loginButton:hover,
+#addTransactionButton:hover {
+
+    background: var(--primary-dark);
+
+    transform: translateY(-1px);
+
+}
+
+
+#logoutButton {
+
+    background: transparent;
+
+    color: var(--balance);
+
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+
+    padding: 10px 18px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    transition: 0.2s ease;
+
+}
+
+
+#logoutButton:hover {
+
+    background: var(--primary);
+    color: white;
+
+}
+
+
+/* =====================================
+   5. ERROR AND DEMO MESSAGE
+===================================== */
+
+.error-message {
+
+    color: var(--error);
+
+    font-size: 13px;
+
+    margin-bottom: 10px;
+
+    min-height: 16px;
+
+}
+
+
+.demo-info {
+
+    background: var(--light-purple);
+
+    color: var(--secondary-text);
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    margin-top: 22px;
+
+}
+
+
+.footer-text {
+
+    color: var(--secondary-text);
+
+    font-size: 12px;
+
+    margin-top: 22px;
+
+}
+
+
+/* =====================================
+   6. DASHBOARD PAGE
+===================================== */
+
+.dashboard-page {
+
+    font-family: Arial, sans-serif;
+
+    background: var(--background);
+
+    min-height: 100vh;
+
+    color: var(--text);
+
+}
+
+
+/* =====================================
+   7. NAVIGATION BAR
+===================================== */
+
+.navbar {
+
+    background: var(--card);
+
+    border-bottom: 1px solid var(--border);
+
+    padding: 18px 6%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+.navbar .logo {
+
+    margin: 0;
+
+    font-size: 26px;
+
+}
+
+
+/* =====================================
+   8. MAIN DASHBOARD CONTAINER
+===================================== */
+
+.dashboard-container {
+
+    width: 88%;
+
+    max-width: 1200px;
+
+    margin: 35px auto;
+
+}
+
+
+/* =====================================
+   9. WELCOME SECTION
+===================================== */
+
+.welcome-section {
+
+    margin-bottom: 30px;
+
+}
+
+
+.welcome-section h2 {
+
+    font-size: 26px;
+
+    color: var(--text);
+
+    margin-bottom: 8px;
+
+}
+
+
+.welcome-section p {
+
+    color: var(--secondary-text);
+
+    font-size: 14px;
+
+}
+
+
+/* =====================================
+   10. SUMMARY CARDS
+===================================== */
+
+.summary-cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.summary-card {
+
+    padding: 25px;
+
+    border-radius: 14px;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+
+}
+
+
+.summary-card h3 {
+
+    font-size: 15px;
+
+    margin-bottom: 15px;
+
+    color: var(--secondary-text);
+
+}
+
+
+.summary-card p {
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+}
+
+
+.income-card {
+
+    border-left: 4px solid var(--income);
+
+}
+
+
+.income-card p {
+
+    color: var(--income);
+
+}
+
+
+.expense-card {
+
+    border-left: 4px solid var(--expense);
+
+}
+
+
+.expense-card p {
+
+    color: var(--expense);
+
+}
+
+
+.balance-card {
+
+    border-left: 4px solid var(--balance);
+
+}
+
+
+.balance-card p {
+
+    color: var(--balance);
+
+}
+
+
+/* =====================================
+   11. TRANSACTION FORM SECTION
+===================================== */
+
+.transaction-form-section,
+.history-section {
+
+    background: var(--card);
+
+    padding: 28px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    margin-bottom: 30px;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+
+}
+
+
+.transaction-form-section h2,
+.history-section h2 {
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+
+    color: var(--text);
+
+}
+
+
+#transactionForm {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 10px 20px;
+
+}
+
+
+/* =====================================
+   12. TRANSACTION SEARCH AND FILTERS
+===================================== */
+
+.transaction-filters {
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 22px;
+
+}
+
+
+/* Search bar */
+
+#searchTransaction {
+
+    flex: 2;
+
+    min-width: 200px;
+
+}
+
+
+/* Type, Category and Sort dropdowns */
+
+#filterType,
+#filterCategory,
+#sortOrder {
+
+    flex: 1;
+
+    min-width: 150px;
+
+}
+
+
+/* Common styling for all history controls */
+
+#searchTransaction,
+#filterType,
+#filterCategory,
+#sortOrder {
+
+    padding: 12px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 8px;
+
+    outline: none;
+
+    background: var(--card-light);
+
+    color: var(--text);
+
+    font-size: 14px;
+
+    transition: 0.2s ease;
+
+}
+
+
+/* Search placeholder */
+
+#searchTransaction::placeholder {
+
+    color: #A89DB9;
+
+}
+
+
+/* Dropdown cursor */
+
+#filterType,
+#filterCategory,
+#sortOrder {
+
+    cursor: pointer;
+
+}
+
+
+/* Dropdown options */
+
+#filterType option,
+#filterCategory option,
+#sortOrder option {
+
+    background: var(--card);
+
+    color: var(--text);
+
+}
+
+
+/* Focus effect */
+
+#searchTransaction:focus,
+#filterType:focus,
+#filterCategory:focus,
+#sortOrder:focus {
+
+    border-color: var(--primary);
+
+    box-shadow: 0 0 0 3px rgba(146, 116, 208, 0.18);
+
+}
+
+
+/* =====================================
+   13. TRANSACTION TABLE
+===================================== */
+
+.table-container {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+}
+
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 650px;
+
+}
+
+
+th,
+td {
+
+    padding: 15px;
+
+    text-align: left;
+
+    border-bottom: 1px solid var(--border);
+
+    font-size: 14px;
+
+}
+
+
+th {
+
+    color: var(--balance);
+
+    background: var(--card-light);
+
+    font-weight: bold;
+
+}
+
+
+td {
+
+    color: var(--secondary-text);
+
+}
+
+
+/* =====================================
+   14. EDIT AND DELETE BUTTONS
+===================================== */
+
+.edit-button,
+.delete-button {
+
+    color: white;
+
+    border: none;
+
+    padding: 7px 12px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    margin: 2px;
+
+    transition: 0.2s ease;
+
+}
+
+
+/* Edit button */
+
+.edit-button {
+
+    background: #795CB5;
+
+}
+
+
+.edit-button:hover {
+
+    background: #634795;
+
+}
+
+
+/* Delete button */
+
+.delete-button {
+
+    background: #A94F69;
+
+}
+
+
+.delete-button:hover {
+
+    background: #873B53;
+
+}
+
+
+/* =====================================
+   15. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .summary-cards {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    #transactionForm {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .dashboard-container {
+
+        width: 92%;
+
+    }
+
+
+    .navbar {
+
+        padding: 16px 4%;
+
+    }
+
+
+    .welcome-section h2 {
+
+        font-size: 22px;
+
+    }
+
+}
+
+
+/* =====================================
+   16. MOBILE FILTER LAYOUT
+===================================== */
+
+@media (max-width: 600px) {
+
+    .transaction-filters {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    #searchTransaction,
+    #filterType,
+    #filterCategory,
+    #sortOrder {
+
+        width: 100%;
+
+        min-width: 0;
+
+    }
+
+}
+
+
+/* =====================================
+   17. SMALL SCREEN ADJUSTMENTS
+===================================== */
+
+@media (max-width: 480px) {
+
+    .login-card {
+
+        padding: 30px 22px;
+
+    }
+
+
+    .logo {
+
+        font-size: 26px;
+
+    }
+
+
+    .transaction-form-section,
+    .history-section {
+
+        padding: 18px;
+
+    }
+
+}

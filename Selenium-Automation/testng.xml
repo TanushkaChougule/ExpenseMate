@@ -1,0 +1,16 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ExpenseMate Automation Suite">
+
+    <test name="ExpenseMate Tests">
+        <classes>
+            <class name="com.expensemate.tests.ExpenseMateLaunchTest"/>
+            <class name="com.expensemate.tests.LoginTest"/>
+            <class name="com.expensemate.tests.DashboardTest"/>
+            <class name="com.expensemate.tests.TransactionTest"/>
+            <class name="com.expensemate.tests.SearchFilterTest"/>
+            <class name="com.expensemate.tests.SortingSummaryTest"/>
+        </classes>
+    </test>
+
+</suite>
